@@ -2,10 +2,6 @@
 
 # Hi there, I'm [Yu Zhang (张彧)](https://aaronz345.github.io) <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" alt="Waving hand">
 
-**Research Scientist at [ByteDance](https://www.bytedance.com/en/)**
-
-Multi-Modal Generative AI · Speech · Spatial Audio · Singing Voice
-
 **[Academic Homepage](https://aaronz345.github.io/)**
 
 [![Email](https://img.shields.io/badge/-Email-3693F3?logo=icloud&logoColor=white)](mailto:aaron9834@icloud.com)
@@ -25,7 +21,7 @@ I earned my PhD in [the College of Computer Science and Technology](http://www.e
 Previously, I graduated from [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/main.htm), Zhejiang University (浙江大学竺可桢学院), with dual bachelor's degrees in Computer Science and Automation. 
 I have also served as a visiting scholar at [University of Rochester](https://www.rochester.edu/) with [Prof. Zhiyao Duan](https://www.hajim.rochester.edu/ece/people/faculty/duan_zhiyao) and [University of Massachusetts Amherst](https://www.umass.edu/) with [Prof. Przemyslaw Grabowicz](https://www.cics.umass.edu/about/directory/przemyslaw-grabowicz).
 
-My research interests primarily focus on Multi-Modal Generative AI, specifically in Speech, Spatial Audio, and Singing Voice. I have published **10+** first-author papers at top international AI conferences, such as NeurIPS, ICML, and ACL. 
+My research interests primarily focus on Multi-Modal Generative AI, specifically in **Speech**, **Spatial Audio**, and **Singing Voice**. I have published **10+** first-author papers at top international AI conferences, such as NeurIPS, ICML, and ACL. 
 
 ### 📝 First-Author Publications
 **denotes co-first authors*
@@ -40,7 +36,7 @@ My research interests primarily focus on Multi-Modal Generative AI, specifically
 
 - ``ACM-MM 2025`` [ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting](https://arxiv.org/abs/2504.20630), **Yu Zhang**, Wenxiang Guo, Changhao Pan, et al.
 - ``ICML 2026`` [SwanSphere: Towards Streaming Synchronized Spatial Audio Generation via Autoregressive Diffusion Transformer](https://arxiv.org/abs/2605.30940), Ke Lei\*, **Yu Zhang\***, Changhao Pan, et al.
-- ``Preprint`` [AMBIT: Spatial Audio Generation and Editing with Executable Plans and Self-Distilling Transfusion](https://arxiv.org/abs/2610.34415), Kam Man Wu\*, **Yu Zhang\***, Pengjun Fang, et al. [Project](https://wjm-george.github.io/AMBIT/) · [Code](https://github.com/WJM-George/AMBIT)
+- ``Preprint`` [AMBIT: Spatial Audio Generation and Editing with Executable Plans and Self-Distilling Transfusion](https://arxiv.org/abs/2610.34415), Kam Man Wu\*, **Yu Zhang\***, Pengjun Fang, et al.
 - ``IJCNLP-AACL 2025`` [ASAudio: A Survey of Advanced Spatial Audio Research](https://arxiv.org/abs/2508.10924), Zhiyuan Zhu\*, **Yu Zhang\***, Wenxiang Guo, et al.
 - ``ACM-MM 2025`` [A Multimodal Evaluation Framework for Spatial Audio Playback Systems: From Localization to Listener Preference](https://dl.acm.org/doi/10.1145/3746027.3755571), Changhao Pan\*, Wenxiang Guo\*, **Yu Zhang\***, et al.
 - ``EMNLP 2026`` [SwanWeave: One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing](https://arxiv.org/abs/2609.04975), Ke Lei\*, Chenyuhao Wen\*, **Yu Zhang\***, et al.
