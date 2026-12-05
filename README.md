@@ -24,7 +24,7 @@ I have also served as a visiting scholar at [University of Rochester](https://ww
 My research interests primarily focus on Multi-Modal Generative AI, specifically in **Speech**, **Spatial Audio**, and **Singing Voice**. I have published **10+** first-author papers at top international AI conferences, such as NeurIPS, ICML, and ACL. 
 
 ### 📝 First-Author Publications
-\* denotes co-first authors; † denotes my role as Project Lead.
+\* denotes co-first authors; † denotes project lead.
 
 #### 💬 Speech
 
