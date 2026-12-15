@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Yu Zhang&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 2688, Total Commits  : 2051, Total PRs: 403, Total PRs Merged: 265, Merged PRs Percentage: 65.76, Total PRs Reviewed: 0, Total Issues: 12, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 2688, Total Commits  : 2098, Total PRs: 403, Total PRs Merged: 265, Merged PRs Percentage: 65.76, Total PRs Reviewed: 0, Total Issues: 12, Contributed to (last year): 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 48.65198208123583;
+        stroke-dashoffset: 48.32798253099134;
       }
     }
   
