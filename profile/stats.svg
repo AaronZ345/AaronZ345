@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Yu Zhang&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 2688, Total Commits  : 2128, Total PRs: 413, Total PRs Merged: 275, Merged PRs Percentage: 66.59, Total PRs Reviewed: 0, Total Issues: 12, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 2689, Total Commits  : 2132, Total PRs: 416, Total PRs Merged: 278, Merged PRs Percentage: 66.83, Total PRs Reviewed: 0, Total Issues: 12, Contributed to (last year): 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 48.09296473081924;
+        stroke-dashoffset: 48.05752426525063;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >413</text>
+      >416</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >275</text>
+      >278</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >66.59 %</text>
+      >66.83 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
